@@ -1,0 +1,18 @@
+# Cadastro e Média de Alunos
+
+## Objetivo
+Criar um programa em JavaScript para
+armazenar alunos e calcular suas médias.
+
+## Funcionalidades
+- Cadastro de alunos e notas.
+- Cálculo da média.
+- Verificação de aprovação e reprovação.
+- Validação de notas inválidas.
+
+## Critério de aprovação
+Média maior ou igual a 7: Aprovado.
+Média menor que 7: Reprovado.
+
+## Tecnologia utilizada
+JavaScript.
