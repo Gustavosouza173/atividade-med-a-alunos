@@ -1,1 +1,1 @@
-# atividade-med-a-alunos
+# atividade-medía-alunos
